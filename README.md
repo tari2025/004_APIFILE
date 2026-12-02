@@ -19,7 +19,7 @@ GET KOMIK
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b272fca7-722b-45b4-b4ff-b7d1645c3a23" />
 
 DELETE KOMIK
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a6b09dc1-5b80-41b2-9900-0f13d027c51e" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/33a15145-a35d-4e89-bcf0-98bf85f3540b" />
 
 
 PUT KOMIK 
