@@ -16,7 +16,7 @@ POST KOMIK
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f76706da-5e93-4344-aaec-c7179d2e47bc" />
 
 GET KOMIK
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/cfbe4943-d989-488a-ab57-13a7785e624e" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b272fca7-722b-45b4-b4ff-b7d1645c3a23" />
 
 DELETE KOMIK
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a6b09dc1-5b80-41b2-9900-0f13d027c51e" />
