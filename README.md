@@ -32,10 +32,11 @@ GET GENRE
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ffce406c-4cea-47d2-9dfc-3dedd8364d9f" />
 
 PUT GENRE
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/96b06632-10c7-4a55-9d22-1200dc505b1e" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/14ef433b-555c-4355-b7bc-d466dd997455" />
 
 DELETE GENRE
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/93841c7e-c710-41fd-b5bf-6316ee81e550" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b98526ab-2336-4f23-b90b-c66fb3b5d2f9" />
+
 
 
 
