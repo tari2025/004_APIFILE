@@ -32,7 +32,19 @@ async function create(req, res) {
       });
     }
     
-    
+    // Lanjutan kode untuk create biasanya seperti ini:
+    const genre = await Genre.create({ nama, deskripsi });
+    return res.status(201).json({
+        message: "Genre berhasil ditambahkan",
+        data: genre
+    });
+  } catch (error) {
+    return res.status(500).json({
+      message: error.message
+    });
+  }
+}
+
 module.exports = {
   getAll,
   create
